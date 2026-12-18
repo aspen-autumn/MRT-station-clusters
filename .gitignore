@@ -1,0 +1,5 @@
+.env
+*.json
+*.csv
+*.zip
+src/mrt_station_clusters/data
